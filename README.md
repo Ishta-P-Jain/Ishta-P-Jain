@@ -30,26 +30,6 @@ I'm a **third-year Computer Science and Engineering student** at **NMAM Institut
 ---
 
 
-## 📚 Currently Learning
-
-```yaml
-Current Focus:
-  - Data Structures and Algorithms using Java
-  - Full Stack Development
-  - Software Engineering
-
-Core CS Fundamentals:
-  - Operating Systems
-  - Database Management Systems
-  - Computer Networks
-
-Exploring:
-  - Backend Development
-  - System Design Fundamentals
-  - Open Source Development
-```
-
----
 
 ## 📊 GitHub Statistics
 
