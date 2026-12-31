@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hey, I'm Ishta P Jain 👋
+# Hey, I'm Ishta P Jain 
 
 ### Software Developer in the Making · B.Tech CSE '28 · Open Source Contributor
 
@@ -19,13 +19,12 @@
 ## 👩‍💻 About Me
 
 I'm a **third-year Computer Science and Engineering student** at **NMAM Institute of Technology, Nitte**, interested in software engineering, full-stack development, and building technology that solves real-world problems.
-
-- 🔭 Building web applications, developer tools, and accessibility-focused software.
-- 🧠 Practicing Data Structures & Algorithms in Java.
-- 🌱 Strengthening my OS, DBMS, and Computer Networks fundamentals.
-- 🌍 Contributing to Wikimedia open-source projects.
-- 🤝 Hackathon enthusiast and collaborative problem-solver.
-- 🎯 Curious about how software works beyond just writing code.
+- Building web applications, developer tools, and accessibility-focused software.
+- Practicing Data Structures & Algorithms in Java.
+- Strengthening my OS, DBMS, and Computer Networks fundamentals.
+- Contributing to Wikimedia open-source projects.
+- Hackathon enthusiast and collaborative problem-solver.
+- Curious about how software works beyond just writing code.
 
 ---
 
