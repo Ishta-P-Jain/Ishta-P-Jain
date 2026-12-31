@@ -29,31 +29,6 @@ I'm a **third-year Computer Science and Engineering student** at **NMAM Institut
 
 ---
 
-
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Ishta-P-Jain&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Ishta-P-Jain&theme=tokyo-night&hide_border=true&area=true)](https://github.com/Ishta-P-Jain)
-
-</div>
-
----
-
 ### Learning with curiosity. Building with purpose. Improving with consistency. ✨
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=100&section=footer" width="100%"/>
